@@ -1,4 +1,3 @@
----
 <p align="center">
   Bank Management System Documentation &copy; 2025
   <br>
